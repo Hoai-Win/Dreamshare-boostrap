@@ -1,0 +1,91 @@
+body {
+  font-family: 'Roboto',
+    sans-serif;
+
+  .btn-danger {
+    background-color: #FF4E50;
+  }
+
+  .btn-outline-danger {
+    border: #FF4E50 solid 1px;
+  }
+
+  .text-danger {
+    color: #FF4E50 !important;
+  }
+
+  .text-666666 {
+    color: #666666;
+  }
+
+  .text-999999 {
+    color: #999999;
+  }
+
+
+
+  header {
+
+    .navigation {
+      top: 50px;
+      width: 100%;
+
+
+      .navigation-right {
+
+        gap: 30px;
+
+        .sign-up {
+
+          width: 90px;
+          height: 36px;
+        }
+      }
+    }
+
+    .center-title {
+
+      top: 220px;
+
+      .holiday-partner {
+        width: 225px;
+        font-size: 14px;
+        height: 40px;
+      }
+    }
+  }
+
+  main {
+    .See-other-partner {
+      width: 180px;
+      height: 40px;
+      color: #FF4E50;
+    }
+
+    .Enter-your-insterests {
+      width: 299px;
+      height: 40px;
+      padding-left: 10px;
+    }
+
+    .earch-partners {
+      width: 172px;
+      height: 40px;
+    }
+  }
+}
+
+footer {
+  .ruler-footer {
+
+    height: 3px;
+
+  }
+
+  .logo {
+    width: 110px;
+    height: 24px;
+  }
+
+
+}
