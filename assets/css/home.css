@@ -89,3 +89,28 @@ footer {
 
 
 }
+
+@media (max-width: 776px) {
+  body {
+
+    header {
+      .big-text {
+        font-size: 16px;
+      }
+      .lager-text {
+        font-size: 18px;
+      }
+    }
+    main {
+      .earch-partners {
+        width: 299px;
+      }
+    }
+
+  }
+
+
+
+
+  
+}
